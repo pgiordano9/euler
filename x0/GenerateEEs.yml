@@ -1,0 +1,16 @@
+name: GitHub Actions Demo
+on: [push]
+jobs:
+  Explore-GitHub-Actions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout CaC repo
+        uses: actions/checkout@v7    
+
+        Use program on `projects` dir
+
+        Checkout all repos in projects dir
+
+        Extract image URLs
+
+        Create EEs in AAP corresponding to extracted images
